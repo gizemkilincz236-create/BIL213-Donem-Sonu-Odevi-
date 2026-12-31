@@ -3,8 +3,8 @@
 BİL213 Veri Yapıları Laboratuvarı Dersi – Dönem Sonu Ödevi (2026–2027 Güz Dönemi)
 
 ## Grup Üyeleri
-- **Ad Soyad** *(Öğrenci No)*
-- *(Diğer grup üyelerini buraya ekleyiniz)*
+- **Gizem Kılınç** *(26110131903)*
+- **Zehra Özdurak** *(25110131079)*
 
 ## Senaryo Açıklaması
 Bu uygulama, bir üniversite kampüsündeki binalar ve duraklar arasındaki ulaşım ağını modelleyen menülü bir C konsol programıdır. Program başlangıçta 7 örnek kampüs durağı (*Ana Kapı, Rektörlük, Mühendislik Fak., Merkezi Kütüphane, Yemekhane, Spor Salonu, Yurtlar*) ve bu durakları birbirine bağlayan çift yönlü yollarla açılır.
