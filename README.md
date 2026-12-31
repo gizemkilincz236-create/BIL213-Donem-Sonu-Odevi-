@@ -39,15 +39,36 @@ gcc kampus_ulasim.c -o kampus_ulasim -Wall -Wextra
 - **Geçersiz girişler:** Harf/hatalı menü seçimi, geçersiz durak numarası, negatif mesafe veya kapasite aşımı durumları güvenli şekilde yönetilir.
 
 ## Ekran Görüntüleri
-> **Ödev kuralı:** Menüdeki her seçeneği (0–9 arası, ayrıca boş yığın uyarısını) en az bir kez çalıştırıp ekran görüntülerini bu klasöre (ör. `ekran_goruntuleri/`) ekleyiniz ve aşağıdaki listeyi doldurunuz.
 
-- [ ] **Menü 1 – Durakları Listele**
-- [ ] **Menü 2 – Yol Haritasını Goster (Matris)**
-- [ ] **Menü 3 – Yeni Yol Ekle / Guncelle**
-- [ ] **Menü 4 – Yeni Durak Ekle**
-- [ ] **Menü 5 – BFS ile Ulasilabilir Duraklar**
-- [ ] **Menü 6 – En Az Durakli Rota Bul (BFS)**
-- [ ] **Menü 7 – Duraga Git (Konum Degistir)**
-- [ ] **Menü 8 – Onceki Duraga Don** *(hem boş geçmiş hem dolu geçmiş)*
-- [ ] **Menü 9 – Gezilen Durak Gecmisini Goster**
-- [ ] **Menü 0 – Cikis**
+### Menü 1 – Durakları Listele
+![Menu 1 - Duraklari Listele](ekran_goruntuleri/menu1_duraklar.png)
+
+### Menü 2 – Yol Haritasını Göster (Matris)
+![Menu 2 - Yol Haritasi](ekran_goruntuleri/menu2_matris.png)
+
+### Menü 3 – Yeni Yol Ekle / Güncelle
+![Menu 3 - Yeni Yol Ekle](ekran_goruntuleri/menu3_yol_ekle.png)
+
+### Menü 4 – Yeni Durak Ekle
+![Menu 4 - Yeni Durak Ekle](ekran_goruntuleri/menu4_durak_ekle.png)
+
+### Menü 5 – BFS ile Ulaşılabilir Duraklar
+![Menu 5 - BFS ile Ulasilabilir Duraklar](ekran_goruntuleri/menu5_bfs_ulasilabilir.png)
+
+### Menü 6 – En Az Duraklı Rota Bul (BFS)
+![Menu 6 - En Az Durakli Rota](ekran_goruntuleri/menu6_bfs_rota.png)
+
+### Menü 7 – Durağa Git
+![Menu 7 - Duraga Git](ekran_goruntuleri/menu7_duraga_git.png)
+
+### Menü 8 – Önceki Durağa Dön (Boş Geçmiş Uyarısı)
+![Menu 8 - Bos Yigin](ekran_goruntuleri/menu8_bos_yigin.png)
+
+### Menü 8 – Önceki Durağa Dön (Dolu Geçmiş)
+![Menu 8 - Onceki Duraga Don](ekran_goruntuleri/menu8_geri_don.png)
+
+### Menü 9 – Gezilen Durak Geçmişini Göster
+![Menu 9 - Durak Gecmisi](ekran_goruntuleri/menu9_gecmis.png)
+
+### Menü 0 – Çıkış
+![Menu 0 - Cikis](ekran_goruntuleri/menu0_cikis.png)
